@@ -5,12 +5,12 @@
   {
    "id": "com.vddhff.espowerlay",
    "name": "ESPOverlay",
-   "version": "1.10",
+   "version": "2.0",
    "author": "vddh",
    "description": "Draws ESP boxes in SpringBoard from the local ESPHost HTTP server (v1.3: orientation-aware coordinate mapping + calibration mode).",
    "section": "Overlay",
-   "file": "packages/com.vddhff.espowerlay-1.10.json",
-   "sha256": "18abb97212f123b130aebe934face95c64c15eb7dcd26bc486816488b143ee8e"
+   "file": "packages/com.vddhff.espowerlay-2.0.json",
+   "sha256": "9165f9f9cdd41b68993b47b9986dc4fac322c455b9f98ce1b761b5ce87676647"
   }
  ]
 }
