@@ -5,12 +5,12 @@
   {
    "id": "com.vddhff.espowerlay",
    "name": "ESPOverlay",
-   "version": "2.7",
+   "version": "2.8",
    "author": "vddh",
    "description": "Draws ESP boxes in SpringBoard from the local ESPHost HTTP server. v2.2: skeleton uses a bounded UIView line pool (no CAShapeLayer/UIBezierPath), poll rate capped, all coordinates validated.",
    "section": "Overlay",
-   "file": "packages/com.vddhff.espowerlay-2.7.json",
-   "sha256": "27848c658daa49087f22e5fb42cbdb370334ee98ecf6441067aca06b3036e6cd"
+   "file": "packages/com.vddhff.espowerlay-2.8.json",
+   "sha256": "51fa1d80fc4e55c6c145db3a4e6415a7d7316be68665a63815f8f59c190e672a"
   }
  ]
 }
